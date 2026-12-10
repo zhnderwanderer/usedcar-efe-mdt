@@ -1,0 +1,102 @@
+seed: 42
+python: 3.12.16
+source: training.csv
+fields:
+- VehYear
+- VehicleAge
+- VehOdo
+- VehBCost
+- MMRAcquisitionAuctionAveragePrice
+- MMRAcquisitionAuctionCleanPrice
+- MMRAcquisitionRetailAveragePrice
+- MMRAcquisitonRetailCleanPrice
+- Auction
+- Make
+- Model
+- Trim
+- SubModel
+- Color
+- Transmission
+- WheelType
+- Nationality
+- Size
+- VNST
+- IsOnlineSale
+cart:
+  max_depth: 3
+  min_samples_leaf: 50
+  random_state: 42
+xgb:
+  max_depth: 4
+  n_estimators: 180
+  learning_rate: 0.06
+  subsample: 1.0
+  colsample_bytree: 1.0
+  random_state: 42
+  n_jobs: 2
+  tree_method: hist
+  eval_metric: logloss
+feature_freeze:
+  candidate_id: C06
+  names:
+  - mileage_age_load
+  inner_score: 0.38004432639835833
+  validation_ap: 0.35799699597261536
+  wrapper_sha256: e5c688d8ffcfac4f946614bd347bdb2063f352c1053a939fe889b1320e43ff52
+  implementation_sha256: 992b375ca83ec6dbaeafcee55beccb1d35b6acc52a389a1a57826e8aa033af96
+tree_again: 0.1.2
+mdt:
+  task: classification
+  training_method: top_down
+  depth_budget: 3
+  max_stages: 2
+  defer_tree_type: weightedsep
+  lambda_leaf: 0.00015
+  lookahead_k: 1
+  c: 0.5
+  random_state: 42
+  same_binarization: true
+  retrain_black_box: false
+binarizer:
+  n_estimators: 32
+  max_depth: 2
+  random_state: 42
+  column_elimination: false
+eta_grid:
+- 0.0
+- 0.0005
+- 0.002
+- 0.008
+- 0.025
+chosen_eta: 0.0005
+validation_target_fallback: 0.35
+selection: 'minimize max absolute validation fallback distance to 0.35, tie: highest
+  mean AP, then smaller eta'
+probability: Jeffreys-smoothed reached training-leaf frequency; fallback XGB probability
+threshold_rule: maximum validation F1, smallest threshold on ties
+bootstrap_date_replicates: 1000
+models:
+  B1:
+    path: models/cart_original.joblib
+    sha256: 004c9e2621f02c7ce6dd163c8ccdd3f120b7172803a50c62ecc1e2fefed807d6
+    threshold: 0.2226762002042901
+  B2:
+    path: models/xgb_original.joblib
+    sha256: f7bcad847f6a2a19fb6b05235617a4f4bbff4eda132f349b23e9fada20ea9c0d
+    threshold: 0.2020864337682724
+  B3:
+    path: models/mdt_original.joblib
+    sha256: b6188cf675deca4e788d6e2221810ba7fa9e302ac1f5f8d59b5c09074fd1aad1
+    threshold: 0.10881885886192322
+  E1:
+    path: models/cart_efe.joblib
+    sha256: 244238d9e7c20bcce531ad6b8af60c1fe28c2f4a3726f72b738d5dd5b742a7db
+    threshold: 0.23531810766721045
+  E2:
+    path: models/xgb_efe.joblib
+    sha256: 881e49183190fada47a9e417c97f3def2b46d920f120f4522d3b1672b2a6f2aa
+    threshold: 0.21029500663280487
+  E3:
+    path: models/mdt_efe.joblib
+    sha256: 45e995b096ce8635f4b211d12b71e9024c2b87be572be611de3c6d04fa3fba60
+    threshold: 0.15238894522190094

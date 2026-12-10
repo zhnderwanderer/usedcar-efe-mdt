@@ -1,0 +1,16 @@
+{
+  "signature": {
+    "configs/final.yaml": "2c9476d066b9d44b7cf99c71d1c6d9c375a06ddf66c89688e3da4f9e45fa5de4",
+    "data/processed/test.parquet": "c3f0c55d069b46fbc0f95a6c62672200edab19a6318b9c8e6eff0210ab278d62",
+    "src/mdt_model.py": "91ee857e2f4131873e44ad1da15ede302733dc6f6ed41fa6d0825de20bfe756e",
+    "src/feature_program.py": "992b375ca83ec6dbaeafcee55beccb1d35b6acc52a389a1a57826e8aa033af96",
+    "src/preprocessing.py": "8b964d746546fd79f1f9b6750df74d6aafc183e75d19416639b89a23496911b8",
+    "src/design.py": "bae05d7974ce13bcd6899e95ff7237c7e93a3e97d73a17cb0fe604a6e735528e"
+  },
+  "outputs": {
+    "test_predictions.csv": "1debb66062175d3eff6f81fa7ed89616b991d7becbcf5850589d3184d9dafc98",
+    "route_records_test.csv": "2fd4cb31e69d5714bddedc6407d77144f778232fa4ab52846d3c695102e92244"
+  },
+  "test_rows": 14534,
+  "formal_passes": 1
+}

@@ -1,0 +1,54 @@
+{
+  "winner": {
+    "candidate_id": "X24",
+    "stage": "pair",
+    "features": [
+      "cost_per_mile",
+      "retail_condition_spread"
+    ],
+    "feature_count": 2,
+    "mean_ap": 0.44877862755679904,
+    "fold_1_ap": 0.4215355332772713,
+    "fold_2_ap": 0.44908975356884395,
+    "fold_3_ap": 0.47571059582428166
+  },
+  "best_nonempty": {
+    "candidate_id": "X24",
+    "stage": "pair",
+    "features": [
+      "cost_per_mile",
+      "retail_condition_spread"
+    ],
+    "feature_count": 2,
+    "mean_ap": 0.44877862755679904,
+    "fold_1_ap": 0.4215355332772713,
+    "fold_2_ap": 0.44908975356884395,
+    "fold_3_ap": 0.47571059582428166
+  },
+  "groups": {
+    "identity": [],
+    "cart_selected": [
+      "mileage_age_load"
+    ],
+    "xgb_best_nonempty": [
+      "cost_per_mile",
+      "retail_condition_spread"
+    ]
+  },
+  "thresholds": {
+    "original": {
+      "identity": 0.2143973410129547,
+      "cart_selected": 0.21286961436271667,
+      "xgb_best_nonempty": 0.1978244036436081
+    },
+    "tuned_check": {
+      "identity": 0.20344625413417816,
+      "cart_selected": 0.19537970423698425,
+      "xgb_best_nonempty": 0.2183796763420105
+    }
+  },
+  "selected_formulas": {
+    "cost_per_mile": "cost / (odo + 1000)",
+    "retail_condition_spread": "(rc - ra) / maximum(ra, 100)"
+  }
+}

@@ -1,0 +1,9 @@
+Single-feature screening complete: ['cost_per_year', 'value_per_mile', 'miles_per_year', 'retail_condition_spread', 'cost_per_mile']
+Frozen before loading outer validation: {'candidate_id': 'X24', 'stage': 'pair', 'features': ['cost_per_mile', 'retail_condition_spread'], 'feature_count': 2, 'mean_ap': 0.44877862755679904, 'fold_1_ap': 0.4215355332772713, 'fold_2_ap': 0.44908975356884395, 'fold_3_ap': 0.47571059582428166}
+     config               arm       ap  roc_auc   recall  precision_top10
+   original          identity 0.420144 0.749494 0.356271         0.430034
+   original     cart_selected 0.418305 0.747916 0.374584         0.422526
+   original xgb_best_nonempty 0.421869 0.750788 0.402331         0.430034
+tuned_check          identity 0.423040 0.748132 0.360155         0.432765
+tuned_check     cart_selected 0.421463 0.747203 0.389567         0.435495
+tuned_check xgb_best_nonempty 0.423696 0.749679 0.341287         0.434130

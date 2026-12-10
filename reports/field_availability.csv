@@ -1,0 +1,35 @@
+source_field,dictionary_field,used,reason,definition,openml_mismatches
+RefId,RefID,False,拍卖流水号，仅用于核验索引,Unique (sequential) number assigned to vehicles,
+IsBadBuy,IsBadBuy,False,标签，可避免的不良采购,Identifies if the kicked vehicle was an avoidable purchase,0.0
+PurchDate,PurchDate,False,购车日期，仅用于分段、配对和审计,The Date the vehicle was Purchased at Auction,0.0
+Auction,Auction,True,车辆固有属性或交易信息,Auction provider at which the  vehicle was purchased,0.0
+VehYear,VehYear,True,车辆固有属性或交易信息,The manufacturer's year of the vehicle,0.0
+VehicleAge,VehicleAge,True,车辆固有属性或交易信息,The Years elapsed since the manufacturer's year,0.0
+Make,Make,True,车辆固有属性或交易信息,Vehicle Manufacturer,0.0
+Model,Model,True,车辆固有属性或交易信息,Vehicle Model,0.0
+Trim,Trim,True,车辆固有属性或交易信息,Vehicle Trim Level,0.0
+SubModel,SubModel,True,车辆固有属性或交易信息,Vehicle Submodel,0.0
+Color,Color,True,车辆固有属性或交易信息,Vehicle Color,0.0
+Transmission,Transmission,True,车辆固有属性或交易信息,"Vehicles transmission type (Automatic, Manual)",0.0
+WheelTypeID,WheelTypeID,False,保留轮型描述，舍弃重复编码,The type id of the vehicle wheel,0.0
+WheelType,WheelType,True,车辆固有属性或交易信息,"The vehicle wheel type description (Alloy, Covers)",0.0
+VehOdo,VehOdo,True,车辆固有属性或交易信息,The vehicles odometer reading,0.0
+Nationality,Nationality,True,车辆固有属性或交易信息,The Manufacturer's country,0.0
+Size,Size,True,车辆固有属性或交易信息,"The size category of the vehicle (Compact, SUV, etc.)",0.0
+TopThreeAmericanName,TopThreeAmericanName,False,制造商派生分组，保留 Make,Identifies if the manufacturer is one of the top three American manufacturers,0.0
+MMRAcquisitionAuctionAveragePrice,MMRAcquisitionAuctionAveragePrice,True,交易时点估价,Acquisition price for this vehicle in average condition at time of purchase,0.0
+MMRAcquisitionAuctionCleanPrice,MMRAcquisitionAuctionCleanPrice,True,交易时点估价,Acquisition price for this vehicle in the above Average condition at time of purchase,0.0
+MMRAcquisitionRetailAveragePrice,MMRAcquisitionRetailAveragePrice,True,交易时点估价,Acquisition price for this vehicle in the retail market in average condition at time of purchase,0.0
+MMRAcquisitonRetailCleanPrice,MMRAcquisitonRetailCleanPrice,True,交易时点估价,Acquisition price for this vehicle in the retail market in above average condition at time of purchase,0.0
+MMRCurrentAuctionAveragePrice,MMRCurrentAuctionAveragePrice,False,当前日估价，交易时点无法确认,Acquisition price for this vehicle in average condition as of current day,0.0
+MMRCurrentAuctionCleanPrice,MMRCurrentAuctionCleanPrice,False,当前日估价，交易时点无法确认,Acquisition price for this vehicle in the above condition as of current day,0.0
+MMRCurrentRetailAveragePrice,MMRCurrentRetailAveragePrice,False,当前日估价，交易时点无法确认,Acquisition price for this vehicle in the retail market in average condition as of current day,0.0
+MMRCurrentRetailCleanPrice,MMRCurrentRetailCleanPrice,False,当前日估价，交易时点无法确认,Acquisition price for this vehicle in the retail market in above average condition as of current day,0.0
+PRIMEUNIT,PRIMEUNIT,False,高缺失且交易时点不明,Identifies if the vehicle would have a higher demand than a standard purchase,0.0
+AUCGUART,AUCGUART,False,高缺失且交易时点不明,"The level guarntee provided by auction for the vehicle (Green light - Guaranteed/arbitratable, Yellow Light - caution/issue, red light - sold as is)",0.0
+BYRNO,BYRNO,False,买家编号，避免实体记忆,Unique number assigned to the buyer that purchased the vehicle,0.0
+VNZIP1,VNZIP,False,首版采用州，舍弃细粒度邮编,Zipcode where the car was purchased,0.0
+VNST,VNST,True,车辆固有属性或交易信息,State where the the car was purchased,0.0
+VehBCost,VehBCost,True,交易完成时已支付,Acquisition cost paid for the vehicle at time of purchase,68.0
+IsOnlineSale,IsOnlineSale,True,车辆固有属性或交易信息,Identifies if the vehicle was originally purchased online,0.0
+WarrantyCost,WarrantyCost,False,字典只给出保修期限和价格，报价时点不明,Warranty price (term=36month  and millage=36K),0.0

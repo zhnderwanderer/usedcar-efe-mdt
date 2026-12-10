@@ -1,0 +1,3 @@
+baseline,with_features,delta_ap,lower_95,upper_95,dates,replicates,skipped
+original_identity,original_xgb_best_nonempty,0.001724271579467973,-0.0018517317958928858,0.005251703141802856,101,1000,0
+tuned_check_identity,tuned_check_xgb_best_nonempty,0.0006567644398413619,-0.0025169801358989967,0.0037344427018107204,101,1000,0

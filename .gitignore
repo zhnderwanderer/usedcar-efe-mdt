@@ -1,0 +1,9 @@
+data/raw/
+data/processed/
+.venv/
+.bootstrap/
+.mdt-probe/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.tmp

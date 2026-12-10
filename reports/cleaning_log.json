@@ -1,0 +1,116 @@
+{
+  "raw_shape": [
+    72983,
+    34
+  ],
+  "unique_ids": 72983,
+  "exact_duplicates": 0,
+  "matching_non_id_inputs": 0,
+  "near_duplicate_rows": 18,
+  "invalid_numeric": {
+    "VehYear": 0,
+    "VehicleAge": 0,
+    "VehOdo": 0,
+    "VehBCost": 0,
+    "MMRAcquisitionAuctionAveragePrice": 0,
+    "MMRAcquisitionAuctionCleanPrice": 0,
+    "MMRAcquisitionRetailAveragePrice": 0,
+    "MMRAcquisitonRetailCleanPrice": 0
+  },
+  "zero_values": {
+    "VehYear": 0,
+    "VehicleAge": 2,
+    "VehOdo": 0,
+    "VehBCost": 0,
+    "MMRAcquisitionAuctionAveragePrice": 828,
+    "MMRAcquisitionAuctionCleanPrice": 697,
+    "MMRAcquisitionRetailAveragePrice": 828,
+    "MMRAcquisitonRetailCleanPrice": 828
+  },
+  "normalized_numeric_ranges": {
+    "VehYear": [
+      2001.0,
+      2010.0
+    ],
+    "VehicleAge": [
+      0.0,
+      9.0
+    ],
+    "VehOdo": [
+      4825.0,
+      115717.0
+    ],
+    "VehBCost": [
+      1.0,
+      45469.0
+    ],
+    "MMRAcquisitionAuctionAveragePrice": [
+      0.0,
+      35722.0
+    ],
+    "MMRAcquisitionAuctionCleanPrice": [
+      0.0,
+      36859.0
+    ],
+    "MMRAcquisitionRetailAveragePrice": [
+      0.0,
+      39080.0
+    ],
+    "MMRAcquisitonRetailCleanPrice": [
+      0.0,
+      41482.0
+    ]
+  },
+  "openml_row_mismatches_by_field": {
+    "IsBadBuy": 0,
+    "PurchDate": 0,
+    "Auction": 0,
+    "VehYear": 0,
+    "VehicleAge": 0,
+    "Make": 0,
+    "Model": 0,
+    "Trim": 0,
+    "SubModel": 0,
+    "Color": 0,
+    "Transmission": 0,
+    "WheelTypeID": 0,
+    "WheelType": 0,
+    "VehOdo": 0,
+    "Nationality": 0,
+    "Size": 0,
+    "TopThreeAmericanName": 0,
+    "MMRAcquisitionAuctionAveragePrice": 0,
+    "MMRAcquisitionAuctionCleanPrice": 0,
+    "MMRAcquisitionRetailAveragePrice": 0,
+    "MMRAcquisitonRetailCleanPrice": 0,
+    "MMRCurrentAuctionAveragePrice": 0,
+    "MMRCurrentAuctionCleanPrice": 0,
+    "MMRCurrentRetailAveragePrice": 0,
+    "MMRCurrentRetailCleanPrice": 0,
+    "PRIMEUNIT": 0,
+    "AUCGUART": 0,
+    "BYRNO": 0,
+    "VNZIP1": 0,
+    "VNST": 0,
+    "VehBCost": 68,
+    "IsOnlineSale": 0,
+    "WarrantyCost": 0
+  },
+  "sources": [
+    [
+      "training.csv",
+      "https://raw.githubusercontent.com/quarbby/Don-t-Get-Kicked/ab86c104688ab66aec9481c6bad13213ee7d1eb4/data/training.csv",
+      "d21f5285e91e6e7534a9d5c44781a6e22f9948c3c775b06fb1ed97a9101ccb35"
+    ],
+    [
+      "Carvana_Data_Dictionary.txt",
+      "https://raw.githubusercontent.com/quarbby/Don-t-Get-Kicked/ab86c104688ab66aec9481c6bad13213ee7d1eb4/data/Carvana_Data_Dictionary.txt",
+      "1891c0659cb5842e24f4f59ff40f36bb3ad89305b59be8179680a7c8a6c57925"
+    ],
+    [
+      "kick.pq",
+      "https://data.openml.org/datasets/0004/41162/dataset_41162.pq",
+      "0cc49df3b51fbf8ad91f99d554304c3e50b82e03ce2e5d929094894a6fd9e310"
+    ]
+  ]
+}

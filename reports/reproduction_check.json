@@ -1,0 +1,24 @@
+{
+  "training_and_validation_only": true,
+  "independent_environment": "macOS arm64 / CPython 3.12.16 / requirements.txt",
+  "checks": {
+    "configs/splits.json": true,
+    "configs/feature_freeze.json": true,
+    "results/baselines.csv": true,
+    "results/development_metrics.csv": true,
+    "results/validation_tradeoff.csv": true,
+    "results/efe_top3.json": true,
+    "reports/tree_rules_original.json": true,
+    "reports/tree_rules_efe.json": true,
+    "candidate_history_excluding_runtime": true,
+    "no_formal_test_in_independent_run": true
+  },
+  "model_hashes": {
+    "cart_original.joblib": true,
+    "xgb_original.joblib": true,
+    "mdt_efe.joblib": true,
+    "xgb_efe.joblib": true,
+    "cart_efe.joblib": true,
+    "mdt_original.joblib": true
+  }
+}

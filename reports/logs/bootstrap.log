@@ -1,0 +1,8 @@
+Collecting uv
+  Using cached uv-0.13.13-py3-none-macosx_11_0_arm64.whl.metadata (11 kB)
+Using cached uv-0.13.13-py3-none-macosx_11_0_arm64.whl (14.9 MB)
+Installing collected packages: uv
+Successfully installed uv-0.13.13
+Using CPython 3.12.16
+Creating virtual environment at: .venv
+Activate with: source .venv/bin/activate

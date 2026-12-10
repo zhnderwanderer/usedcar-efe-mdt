@@ -1,0 +1,50 @@
+[
+  [
+    {
+      "conditions": [
+        [
+          "MMRAcquisitionAuctionAveragePrice",
+          15577.5,
+          true
+        ],
+        [
+          "WheelType=MISSING",
+          0.5,
+          true
+        ]
+      ],
+      "action": 0,
+      "training_reached": 41696,
+      "risk": 0.09481497469841955
+    },
+    {
+      "conditions": [
+        [
+          "MMRAcquisitionAuctionAveragePrice",
+          15577.5,
+          true
+        ],
+        [
+          "WheelType=MISSING",
+          0.5,
+          false
+        ]
+      ],
+      "action": "defer",
+      "training_reached": 2053,
+      "risk": 0.6497078870496592
+    },
+    {
+      "conditions": [
+        [
+          "MMRAcquisitionAuctionAveragePrice",
+          15577.5,
+          false
+        ]
+      ],
+      "action": "defer",
+      "training_reached": 58,
+      "risk": 0.4491525423728814
+    }
+  ]
+]

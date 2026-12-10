@@ -1,0 +1,10 @@
+{
+  "candidate_id": "C06",
+  "names": [
+    "mileage_age_load"
+  ],
+  "inner_score": 0.38004432639835833,
+  "validation_ap": 0.35799699597261536,
+  "wrapper_sha256": "e5c688d8ffcfac4f946614bd347bdb2063f352c1053a939fe889b1320e43ff52",
+  "implementation_sha256": "992b375ca83ec6dbaeafcee55beccb1d35b6acc52a389a1a57826e8aa033af96"
+}

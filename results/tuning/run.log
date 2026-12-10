@@ -1,0 +1,31 @@
+Fold 1 | original | CART complete
+Fold 1 | original | XGBoost complete
+Fold 1 | original | MDT complete
+Fold 1 | efe | CART complete
+Fold 1 | efe | XGBoost complete
+Fold 1 | efe | MDT complete
+Fold 2 | original | CART complete
+Fold 2 | original | XGBoost complete
+Fold 2 | original | MDT complete
+Fold 2 | efe | CART complete
+Fold 2 | efe | XGBoost complete
+Fold 2 | efe | MDT complete
+Fold 3 | original | CART complete
+Fold 3 | original | XGBoost complete
+Fold 3 | original | MDT complete
+Fold 3 | efe | CART complete
+Fold 3 | efe | XGBoost complete
+Fold 3 | efe | MDT complete
+ family      arm   variant       ap   recall  precision  coverage
+   CART original reference 0.341464 0.270255   0.525351       NaN
+   CART original     tuned 0.361222 0.350166   0.410273       NaN
+XGBoost original reference 0.420144 0.356271   0.413393       NaN
+XGBoost original     tuned 0.423040 0.360155   0.417901       NaN
+    MDT original reference 0.297577 0.233629   0.715986  0.955880
+    MDT original     tuned 0.345457 0.228080   0.713542  0.960388
+   CART      efe reference 0.357997 0.394562   0.362570       NaN
+   CART      efe     tuned 0.373278 0.245838   0.606849       NaN
+XGBoost      efe reference 0.418305 0.374584   0.397761       NaN
+XGBoost      efe     tuned 0.421463 0.389567   0.384236       NaN
+    MDT      efe reference 0.297039 0.234739   0.716949  0.959159
+    MDT      efe     tuned 0.362510 0.394562   0.362570  0.960388

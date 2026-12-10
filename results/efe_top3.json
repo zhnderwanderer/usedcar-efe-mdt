@@ -1,0 +1,27 @@
+[
+  {
+    "candidate_id": "C06",
+    "names": [
+      "mileage_age_load"
+    ],
+    "inner_score": 0.38004432639835833,
+    "validation_ap": 0.35799699597261536
+  },
+  {
+    "candidate_id": "C22",
+    "names": [
+      "cost_per_year"
+    ],
+    "inner_score": 0.3805464088914841,
+    "validation_ap": 0.35541170812812223
+  },
+  {
+    "candidate_id": "C08",
+    "names": [
+      "cost_per_year",
+      "mileage_age_load"
+    ],
+    "inner_score": 0.3806430645480707,
+    "validation_ap": 0.35494302227624175
+  }
+]

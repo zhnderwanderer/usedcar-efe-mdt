@@ -1,0 +1,78 @@
+{
+  "primary": "original",
+  "params": {
+    "original": {
+      "max_depth": 4,
+      "n_estimators": 180,
+      "learning_rate": 0.06,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "random_state": 42,
+      "n_jobs": 2,
+      "tree_method": "hist",
+      "eval_metric": "logloss"
+    },
+    "tuned_check": {
+      "max_depth": 3,
+      "n_estimators": 180,
+      "learning_rate": 0.06,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "random_state": 42,
+      "n_jobs": 2,
+      "tree_method": "hist",
+      "eval_metric": "logloss",
+      "min_child_weight": 1
+    }
+  },
+  "folds": [
+    {
+      "train_end": "2009-04-22",
+      "valid_start": "2009-04-23",
+      "valid_end": "2009-08-24"
+    },
+    {
+      "train_end": "2009-08-24",
+      "valid_start": "2009-08-25",
+      "valid_end": "2009-12-02"
+    },
+    {
+      "train_end": "2009-12-02",
+      "valid_start": "2009-12-03",
+      "valid_end": "2010-03-29"
+    }
+  ],
+  "formulas": {
+    "miles_per_year": "odo / (age + 1)",
+    "auction_discount": "(aa - cost) / maximum(aa, 100)",
+    "cost_per_mile": "cost / (odo + 1000)",
+    "retail_margin": "(ra - cost) / maximum(ra, 100)",
+    "auction_condition_spread": "(ac - aa) / maximum(aa, 100)",
+    "retail_condition_spread": "(rc - ra) / maximum(ra, 100)",
+    "auction_gap_usd": "cost - aa",
+    "retail_uplift": "(ra - aa) / maximum(aa, 100)",
+    "mileage_age_load": "log1p(odo) * (age + 1)",
+    "cost_per_year": "cost / (age + 1)",
+    "cost_vs_clean": "(cost - ac) / maximum(ac, 100)",
+    "value_per_mile": "ra / (odo + 1000)",
+    "retail_gap_usd": "ra - cost",
+    "clean_retail_uplift": "(rc - ac) / maximum(ac, 100)"
+  },
+  "symbols": {
+    "odo": "VehOdo",
+    "age": "VehicleAge",
+    "cost": "VehBCost",
+    "aa": "MMRAcquisitionAuctionAveragePrice",
+    "ac": "MMRAcquisitionAuctionCleanPrice",
+    "ra": "MMRAcquisitionRetailAveragePrice",
+    "rc": "MMRAcquisitonRetailCleanPrice"
+  },
+  "budget": 30,
+  "search": "Identity; all 14 singles; all pairs of top 5 singles; top-rank subsets 123,124,135,1234,12345",
+  "criterion": "Mean of three forward-fold AP scores, then fewer features, then lexicographic names",
+  "cutoff": "Maximum F1 on pooled forward out-of-fold scores, smallest threshold in a tie",
+  "arms": "Identity, previous CART selection, best nonempty XGB set; Identity also eligible to win",
+  "secondary": "Previously tuned XGB configuration uses exactly the same frozen feature sets; no reselection",
+  "outer": "Existing development validation period. No formal test loaded.",
+  "implementation": "992b375ca83ec6dbaeafcee55beccb1d35b6acc52a389a1a57826e8aa033af96"
+}
